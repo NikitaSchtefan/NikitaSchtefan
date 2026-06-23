@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Nikita 👋
 
-<!--
-**NikitaSchtefan/NikitaSchtefan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Business Analyst from Ukraine 🇺🇦
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am learning Business Analysis and developing practical skills in:
+
+- Requirements Gathering
+- User Stories
+- Use Cases
+- BPMN
+- UML
+- Agile & Scrum
+- SQL
+- Git & GitHub
+
+## Tools
+
+- Jira
+- Confluence
+- Miro
+- Figma
+- GitHub
+
+## Current Goals
+
+- Build a strong BA portfolio
+- Improve analytical thinking
+- Learn system analysis
+- Start my career as a Business Analyst
+
